@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNOWPEAK RUN — Alpine Rescue Flying</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0a1220; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; }
+  #gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #hud { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #boot {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #cfe2f5; background: #0a1220; letter-spacing: 0.35em;
+    font: 600 15px "Segoe UI", system-ui, sans-serif;
+  }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js" } }
+</script>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="gl"></canvas>
+  <canvas id="hud" width="1280" height="720"></canvas>
+  <div id="boot">SNOWPEAK RUN &middot; LOADING</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
